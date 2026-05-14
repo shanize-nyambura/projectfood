@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<h1>Hello Welcome to my Hotel</h1>
+
+<div class="w-50">
+    <h3 class="text-center">Menu</h3>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Food</th>
+                <th>Price</th>
+                <th>Description</th>
+            </tr>
+
+        <tbody>
+            {% for food in data %}
+            <tr>
+                <td>{{food.name}}</td>
+                <td>{{ food.price }}</td>
+                <td>{{ food.description }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+        </thead>
+    </table>
+</div>
+
+
+
+{% endblock %}
